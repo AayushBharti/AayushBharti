@@ -4,7 +4,7 @@
   <a href="https://aayushbharti.in/">
     <img
       alt="Aayush Bharti"
-      src="./assets/banner.webp"
+      src="./assets/banner.gif"
       width="100%"
     />
   </a>
