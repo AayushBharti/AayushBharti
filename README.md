@@ -20,7 +20,7 @@
 ✍️ &ensp; <b>Latest writing</b>
 <img src="./assets/divider.gif"><br>
 
-<a href="https://aayushbharti.in/" target="_blank"><img align='right' src='./assets/octocat.gif' width='210' alt='Octocat'></a>
+<a href="https://keythm.aayushbharti.in/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/keythm-dark.gif" /><img align="right" src="./assets/keythm-light.gif" width="280" alt="Keythm, a typing test with real mechanical key sounds. Try the typing test" /></picture></a>
 
 <!-- BLOG-POST-LIST:START -->
 - [Microsoft 365 Outage: Why Every Reboot Failed](https://aayushbharti.in/blog/microsoft-365-outage-system-design-lessons)
@@ -39,7 +39,7 @@
 [![My Skills](https://go-skill-icons.vercel.app/api/icons?i=html,css,js,ts,react,nextjs,tailwind,framer,radix,figma,notion,reactrouter,markdown,biome,nodejs,expressjs,redis,postgresql,mongodb,prisma,drizzle,betterauth,turborepo,reactquery,zustand,expo,groq,sentry,pnpm,bun,git,github,githubactions,vercel,docker,aws,cloudflare,debian,bash,python,c&theme=dark&titles=true)](https://aayushbharti.in)
 </p>
 -->
-<!-- no <br/> here: the Octocat's overhang above already spaces this heading -->
+<!-- no <br/> here: the keyboard's overhang above already spaces this heading -->
 📊 &ensp; <b>Weekly development breakdown</b>
 <img src="./assets/divider.gif"><br>
 
