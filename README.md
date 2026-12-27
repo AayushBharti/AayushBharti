@@ -9,7 +9,7 @@
     />
   </a>
 
-<h3>I build production web apps end to end, from the interface to the AI systems behind it.</h3>
+<h3>I build apps and AI agents, from pixels to pipelines.</h3>
 
 - 🌱 Currently learning **DevOps** and **system design**
 - 👨‍💻 Selected work → [aayushbharti.in/projects](https://aayushbharti.in/projects)
